@@ -1,0 +1,27 @@
+# Ignore SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Ignore environment files
+.env
+.env.local
+
+# Ignore node modules
+node_modules/
+
+# Ignore build artifacts
+dist/
+build/
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore IDE files
+.vscode/
+.idea/
+
+# Ignore OpenClaw internal
+.openclaw/
+data/
